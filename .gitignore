@@ -1,0 +1,6 @@
+**/__pycache__/
+**.log
+**.DS_Store
+**.mp4
+segEnv/
+CalibrationPoint.yaml
